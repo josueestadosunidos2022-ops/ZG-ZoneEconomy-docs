@@ -1,5 +1,21 @@
 # ZoneEconomy
 
+## Current version / Versión actual: 2.0.0-beta1
+
+### English
+
+Merchants’ Guild redesign with two-sided trade, final review, item custody and a revamped market and bank. Requires ZoneCrates 3. Use the matching client and server files.
+
+### Español
+
+Gremio de Mercaderes con intercambio a dos mesas, revisión final, custodia de objetos y nuevo mercado y banco. Requiere ZoneCrates 3. Usa juntos el cliente y el servidor.
+
+[Files on CurseForge / Archivos en CurseForge](https://www.curseforge.com/projects/1738044/files)
+
+## Previous documentation / Documentación anterior
+
+The versions named below are historical. / Las versiones citadas abajo son históricas.
+
 ## 1.4.0-beta8 r3/r2 · Forge 1.20.1 · Java 17
 
 ### Español
